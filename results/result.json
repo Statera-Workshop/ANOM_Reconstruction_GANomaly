@@ -1,0 +1,17 @@
+{
+ "name": "unsb_ganomaly",
+ "group": "UNSUP_B",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, AUROC above 0.6",
+ "metric": "AUROC",
+ "value": 0.9949,
+ "chance": 0.5,
+ "first10_loss": 9.11107,
+ "last10_loss": 2.33605,
+ "gpu_h": 0.007,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-26 07:05",
+ "notes": "GANomaly (Akcay et al. 2018): encoder-decoder-encoder generator, discriminator feature matching; loss 1 adv + 50 L1 reconstruction + 1 latent; score ||z - z'||^2. Logged loss = generator loss; 7433 normal train crops, test 6699 (4848 anomalous); 4000 steps; seed 777"
+}
